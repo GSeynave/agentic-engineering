@@ -1,15 +1,15 @@
 # Agentic software engineering
 
-This repository holds reusable engineering procedures. The foundation provides one [technical-design skill](.agents/skills/technical-design/SKILL.md) for turning a requirement into a proposal for human review. It does not retrieve tickets or run an implementation pipeline.
+This repository is the foundation for a reusable, provider-independent framework for executing human-approved software specifications. Requirements analysis, brainstorming, technical design, and approval happen upstream; this framework must not repeat that process.
 
-## Use the design skill
+For personal projects, OpenSpec is the planned source of approved specifications. The framework is intended to retrieve and validate the designated specification, implement it using relevant skills, run deterministic quality gates, obtain independent review, verify requirements coverage, bound corrections, document the result, and wait for explicit human acceptance. Persistent engineering knowledge may be changed only after human approval.
 
-Codex in VS Code Agents is the reference environment. From the framework checkout, try:
+## Current state
 
-> Use technical-design to assess the following requirement: [describe the change]. Inspect the relevant files, compare options, and recommend a design. Stop before implementation.
+**Implemented:** This repository contains foundation documentation defining the framework's purpose, constraints, and planned milestones.
 
-The procedure is Markdown: it does not depend on a particular model or IDE. In an application repository, use that application's architecture, conventions, and business rules as context. Keep that knowledge with the application, not in the shared skill.
+**Not implemented:** There is currently no specification retrieval or validation, OpenSpec integration, implementation workflow, quality-gate runner, independent review, requirements-coverage verification, correction-loop enforcement, or completion orchestration. The roadmap distinguishes these future capabilities from the documentation foundation.
 
-For an initial reuse experiment, an agent with read access to both checkouts can be asked to read the skill at its full filesystem path and analyze the application in its own workspace. This is a proposed test, not the distribution mechanism. Automatic discovery across independent repositories is a [roadmap item](ROADMAP.md).
+OpenSpec's native implementation workflow remains an option. A planned practical experiment will evaluate it before implementation ownership is assigned to OpenSpec or this framework. No formal normalized specification contract is planned unless a concrete integration need demonstrates its value.
 
-See [project instructions](AGENTS.md) for the rules governing changes to this framework.
+See [project instructions](AGENTS.md) for the framework's constraints and [roadmap](ROADMAP.md) for the implementation sequence and status.

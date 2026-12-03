@@ -1,16 +1,24 @@
-# Initialization roadmap
+# Execution framework roadmap
 
-The foundation is the only milestone implemented in this working tree. Each later step is planned, not an available feature.
+The framework consumes specifications that have already undergone requirements analysis, brainstorming, technical design, and human approval. Its work begins with an explicit human request identifying the approved specification. It must not recreate the upstream discovery or proposal process.
 
-| Milestone | Outcome |
-| --- | --- |
-| 1. Foundation | Separate framework guidance, project instructions, and roadmap; retain the shared design skill. |
-| 2. Ticket retrieval | Retrieve requirements and acceptance criteria deterministically where possible. |
-| 3. Discovery and proposal | Exercise the design procedure against application code and ticket requirements. |
-| 4. Approved implementation | Let the human refine or approve the design before delegating implementation. |
-| 5. Quality gates | Run the application's build, tests, coverage, and static analysis as applicable. |
-| 6. Independent review | Review changes independently; bound corrections by retries and tokens, then escalate unresolved issues. |
-| 7. Feedback and improvement | Require human acceptance for completion; propose reusable improvements for approval before changing persistent knowledge. |
-| 8. Orchestration and monitoring | Strengthen transitions, limits, and visibility where actual use shows a gap. |
+## Status
 
-**Future distribution capability:** Discover shared skills automatically from independent application repositories without copying them. Evaluate native harness discovery first; keep the skill content independent of the chosen mechanism. An explicit path is only a way to test reuse, not delivery of this capability.
+**Implemented:** Milestone 1, the documentation foundation. The README, project instructions, and roadmap describe the execution boundary and planned work.
+
+**Not implemented:** All execution capabilities in milestones 2 and later. The sequence below is planned; milestone descriptions are not claims of available features.
+
+## Milestones
+
+| Milestone | Outcome | Status |
+| --- | --- | --- |
+| 1. Execution foundation | Establish the purpose, constraints, status reporting, and roadmap for an approved-spec execution framework; retire the obsolete design-first skill. | Implemented |
+| 2. OpenSpec workflow experiment | Practically evaluate OpenSpec's native apply workflow and related harness capabilities; record evidence before assigning implementation ownership to OpenSpec or the framework. | Planned |
+| 3. Specification retrieval and validation | Retrieve the human-designated approved specification and validate that its relevant requirements, specifications, design decisions, and implementation tasks are usable. Escalate missing, contradictory, or ambiguous content. Start with native OpenSpec capabilities; defer a formal normalized contract unless a concrete integration need demonstrates its value. | Planned |
+| 4. Implementation workflow | Implement an approved specification using relevant skills and repository context, with ownership and task-progress handling informed by milestone 2. | Planned |
+| 5. Deterministic quality gates | Run applicable repository quality checks using explicit, reproducible commands and report evidence. | Planned |
+| 6. Independent review and requirements coverage | Review the implementation independently and verify each specification requirement against implementation and validation evidence. | Planned |
+| 7. Bounded correction, documentation, and acceptance | Propose three correction cycles as the initial default; address findings within the bound and escalate unresolved issues. Document the result and require explicit human acceptance before completion. Configuration and technical enforcement belong to this milestone. | Planned |
+| 8. Approved continuous improvement | Propose reusable knowledge changes for human approval before applying them. | Planned |
+
+Further orchestration, monitoring, and cross-repository distribution should be considered only when practical use demonstrates a need. Prefer native harness discovery and capabilities before building substitutes.
