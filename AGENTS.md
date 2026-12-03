@@ -8,6 +8,9 @@ software engineering framework.
 - Do not invent requirements.
 - Explain technical decisions and trade-offs.
 - Request approval before architectural changes.
+- Obtain explicit human approval of the design before implementation.
+- Propose changes to persistent engineering knowledge for human approval
+  before applying them.
 - Prefer deterministic automation over AI reasoning
   when reasoning is unnecessary.
 - Keep solutions simple and cross-platform.
