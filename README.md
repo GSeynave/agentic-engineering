@@ -18,3 +18,7 @@ For personal projects, OpenSpec is the planned tool for developing specification
 OpenSpec's native implementation workflow remains a separate execution-ownership question. A planned practical experiment will evaluate it before implementation ownership is assigned to OpenSpec or this framework. No formal normalized specification contract is planned unless a concrete integration need demonstrates its value.
 
 See [project instructions](AGENTS.md) for the framework's constraints and [roadmap](ROADMAP.md) for the implementation sequence and status.
+
+## Governance in practice
+
+Start with the [governance rules](GOVERNANCE.md) for decision authority and the [report guide](REPORTS.md) for copyable Markdown. Reports describe what happened; they do not execute checks or grant permission.

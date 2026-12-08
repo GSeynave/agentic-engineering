@@ -22,3 +22,17 @@ The framework documents two distinct workflows. **Discovery** starts from a func
 | 8. Approved continuous improvement | Propose reusable engineering knowledge changes for human approval before applying them. | Planned |
 
 Further orchestration, monitoring, and cross-repository distribution should be considered only when practical use demonstrates a need. Prefer native harness discovery and capabilities before building substitutes.
+
+## Governance delivery within these milestones
+
+M1 supplies the [documented rules](GOVERNANCE.md) and [manual reporting protocol](REPORTS.md), not runtime controls. Keep the existing milestone order:
+
+| Milestone | Evidence sought before claiming the capability |
+| --- | --- |
+| M2 | Observe native task progress, blocked input, fresh reviewer context and permission denial in a disposable experiment. Use the results to recommend an execution owner. |
+| M3 | Trace consumer scenarios and independently expected outcomes to the designated specification before edits; identify the protected baseline. |
+| M4 | Report actual workflow transitions and scope. Identify which consequential operations have an enforceable permission boundary. |
+| M5 | Run applicable checks and actual consumer interactions; demonstrate detection of stale evidence and weakened checks. |
+| M6 | Demonstrate a fresh verifier finding a mismatch without changing the candidate, and connect findings to requirements. |
+| M7 | Demonstrate both correction followed by revalidation and escalation on exhaustion. Distinguish verified from human-accepted. |
+| M8 | Trace a correction to an approved permanent check or contextual review criterion and evidence of its usefulness. |
